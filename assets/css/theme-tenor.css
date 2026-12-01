@@ -1,0 +1,27 @@
+/* =========================================================
+   Version 2 — headings in Tenor Sans (logo-style geometric sans)
+   Body stays Gilroy. Tenor Sans is a free font (SIL OFL).
+   ========================================================= */
+.theme-tenor h1,
+.theme-tenor h2,
+.theme-tenor h3,
+.theme-tenor h4 {
+  font-family: 'Tenor Sans', 'Segoe UI', Arial, sans-serif;
+  font-weight: 400;
+  letter-spacing: -.01em;
+}
+
+.theme-tenor .hero h1 {
+  line-height: 1.05;
+}
+
+.theme-tenor .section-head h2,
+.theme-tenor .section h2,
+.theme-tenor .quiz-intro h2,
+.theme-tenor .mortgage__intro h2,
+.theme-tenor .why__intro h2,
+.theme-tenor .tradein__intro h2,
+.theme-tenor .send__intro h2,
+.theme-tenor .promo__content h2 {
+  line-height: 1.1;
+}

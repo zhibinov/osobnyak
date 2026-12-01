@@ -1,0 +1,60 @@
+/* =========================================================
+   Version 3 — free premium pairing
+   Headings: Playfair Display (elegant high-contrast serif)
+   Body:     Manrope (modern geometric sans)
+   Both are free Google Fonts (SIL OFL).
+   ========================================================= */
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('../fonts/PlayfairDisplay.ttf') format('truetype');
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Manrope';
+  src: url('../fonts/Manrope.ttf') format('truetype');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+.theme-playfair {
+  font-family: 'Manrope', 'Segoe UI', Arial, sans-serif;
+}
+
+.theme-playfair h1,
+.theme-playfair h2,
+.theme-playfair h3,
+.theme-playfair h4 {
+  font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  font-weight: 700;
+  letter-spacing: -.015em;
+}
+
+.theme-playfair .hero h1 {
+  font-weight: 800;
+  line-height: 1.03;
+}
+
+.theme-playfair .section-head h2,
+.theme-playfair .section h2,
+.theme-playfair .quiz-intro h2,
+.theme-playfair .mortgage__intro h2,
+.theme-playfair .why__intro h2,
+.theme-playfair .tradein__intro h2,
+.theme-playfair .send__intro h2,
+.theme-playfair .promo__content h2 {
+  font-weight: 700;
+  line-height: 1.08;
+}
+
+/* Keep display numerals in Tenor Sans for a refined accent */
+.theme-playfair .hero__stat b,
+.theme-playfair .rate-card__value,
+.theme-playfair .project-card__price b,
+.theme-playfair .quiz-result__price,
+.theme-playfair .tradein-step__num,
+.theme-playfair .promo__timer-cell b {
+  font-family: 'Tenor Sans', Georgia, serif;
+}

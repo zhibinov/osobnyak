@@ -1,0 +1,37 @@
+/* =========================================================
+   Version 5 — headings in Montserrat (free, SIL OFL)
+   Body stays Gilroy.
+   ========================================================= */
+@font-face {
+  font-family: 'Montserrat';
+  src: url('../fonts/Montserrat.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+.theme-montserrat h1,
+.theme-montserrat h2,
+.theme-montserrat h3,
+.theme-montserrat h4 {
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+  font-weight: 400;
+  letter-spacing: -.01em;
+}
+
+.theme-montserrat .hero h1 {
+  font-weight: 400;
+  line-height: 1.04;
+}
+
+.theme-montserrat .section-head h2,
+.theme-montserrat .section h2,
+.theme-montserrat .quiz-intro h2,
+.theme-montserrat .mortgage__intro h2,
+.theme-montserrat .why__intro h2,
+.theme-montserrat .tradein__intro h2,
+.theme-montserrat .send__intro h2,
+.theme-montserrat .promo__content h2 {
+  font-weight: 400;
+  line-height: 1.1;
+}

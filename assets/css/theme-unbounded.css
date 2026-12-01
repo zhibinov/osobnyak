@@ -1,0 +1,45 @@
+/* =========================================================
+   Version 4 — headings in Unbounded (free Google Font, SIL OFL)
+   Body stays Gilroy.
+   ========================================================= */
+@font-face {
+  font-family: 'Unbounded';
+  src: url('../fonts/Unbounded.ttf') format('truetype');
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+.theme-unbounded h1,
+.theme-unbounded h2,
+.theme-unbounded h3,
+.theme-unbounded h4 {
+  font-family: 'Unbounded', 'Segoe UI', Arial, sans-serif;
+  font-weight: 600;
+  letter-spacing: -.02em;
+}
+
+.theme-unbounded .hero h1 {
+  font-weight: 600;
+  font-size: clamp(28px, 3.6vw, 48px);
+  line-height: 1.08;
+}
+
+.theme-unbounded .section-head h2,
+.theme-unbounded .section h2,
+.theme-unbounded .quiz-intro h2,
+.theme-unbounded .mortgage__intro h2,
+.theme-unbounded .why__intro h2,
+.theme-unbounded .tradein__intro h2,
+.theme-unbounded .send__intro h2,
+.theme-unbounded .promo__content h2 {
+  font-weight: 600;
+  font-size: clamp(25px, 2.9vw, 40px);
+  line-height: 1.14;
+}
+
+.theme-unbounded .done-card h3,
+.theme-unbounded .project-card h3 {
+  font-size: clamp(17px, 1.4vw, 20px);
+  line-height: 1.2;
+}
