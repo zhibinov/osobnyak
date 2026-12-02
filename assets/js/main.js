@@ -37,10 +37,10 @@
   const projectsGrid = $('#projectsGrid');
   if (projectsGrid) {
     projectsGrid.innerHTML = PROJECTS.map((p) => `
-      <a class="project-card reveal" href="typical-project.html?id=${p.id}" data-floors="${p.floors}" data-area="${p.area}" aria-label="Открыть проект «${p.name}»">
+      <a class="project-card reveal" href="typical-project.html?id=${p.id}" data-floors="${p.floors}" data-area="${p.area}" data-type="${p.type || ''}" aria-label="Открыть проект «${p.name}»">
         <div class="project-card__media">
           <img src="assets/img/${p.img}.jpg" alt="Проект дома «${p.name}» площадью ${p.area} м²" width="900" height="470" loading="lazy">
-          <div class="project-card__badges"><span class="badge">${p.area} м²</span><span class="badge">${p.floorsLabel}</span></div>
+          <div class="project-card__badges">${p.typeLabel ? `<span class="badge badge--type">${p.typeLabel}</span>` : ''}<span class="badge">${p.area} м²</span><span class="badge">${p.floorsLabel}</span></div>
         </div>
         <div class="project-card__body">
           <h3>«${p.name}»</h3>
@@ -87,6 +87,26 @@
         <span class="gallery__caption">${f.caption}</span>
       </button>
     `).join('');
+  }
+
+  /* =========================================================
+     Hero snow decoration
+     ========================================================= */
+  const heroSnow = $('#heroSnow');
+  if (heroSnow && !reducedMotion) {
+    const hero = heroSnow.closest('.hero');
+    const fall = (hero ? hero.offsetHeight : 600) + 80;
+    const count = window.innerWidth < 640 ? 48 : 96;
+    let flakes = '';
+    for (let i = 0; i < count; i += 1) {
+      const size = (Math.random() * 6 + 3).toFixed(1);
+      const duration = (Math.random() * 11 + 8).toFixed(1);
+      const delay = (-Math.random() * 18).toFixed(1);
+      const opacity = (Math.random() * 0.45 + 0.45).toFixed(2);
+      const drift = (Math.random() * 140 - 70).toFixed(0);
+      flakes += `<i style="--x:${(Math.random() * 100).toFixed(2)}%;--s:${size}px;--d:${duration}s;--delay:${delay}s;--o:${opacity};--drift:${drift}px;--fall:${fall}px"></i>`;
+    }
+    heroSnow.innerHTML = flakes;
   }
 
   /* =========================================================
@@ -187,9 +207,12 @@
       projectCards.forEach((card) => {
         const floors = card.dataset.floors;
         const area = Number(card.dataset.area);
+        const type = card.dataset.type;
         const show = filter === 'all'
           || (filter === '1' && floors === '1')
           || (filter === '2' && floors === '2')
+          || (filter === 'block' && type === 'block')
+          || (filter === 'frame' && type === 'frame')
           || (filter === 'small' && area < 130)
           || (filter === 'large' && area >= 150);
         card.classList.toggle('is-hidden', !show);

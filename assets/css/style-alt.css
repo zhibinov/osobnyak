@@ -126,6 +126,51 @@ a.topbar__item:hover{color:#10120d}
 }
 .hero--alt .hero__badge::before{border-color:rgba(16,18,13,.24)}
 
+/* New Year snow on hero */
+.hero__snow{
+  position:absolute;
+  inset:0;
+  z-index:3;
+  overflow:hidden;
+  pointer-events:none;
+}
+.hero__snow i{
+  position:absolute;
+  top:-12px;
+  left:var(--x);
+  width:var(--s);
+  height:var(--s);
+  border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,#fff 0%,rgba(255,255,255,.88) 45%,rgba(255,255,255,0) 72%);
+  box-shadow:0 0 7px rgba(255,255,255,.85),0 0 1px rgba(16,18,13,.4);
+  opacity:0;
+  animation:snowFall var(--d) linear var(--delay) infinite;
+  will-change:transform,opacity;
+}
+.hero__snow i:nth-child(3n){
+  background:radial-gradient(circle at 35% 35%,rgba(173,203,64,.98) 0%,rgba(173,203,64,.6) 45%,rgba(173,203,64,0) 72%);
+  box-shadow:0 0 8px rgba(173,203,64,.5);
+}
+.hero__snow i:nth-child(4n){
+  background:radial-gradient(circle at 35% 35%,rgba(52,53,53,.62) 0%,rgba(52,53,53,.28) 45%,rgba(52,53,53,0) 72%);
+  box-shadow:0 0 4px rgba(52,53,53,.18);
+}
+@keyframes snowFall{
+  0%{transform:translate3d(0,0,0);opacity:0}
+  8%{opacity:var(--o)}
+  92%{opacity:var(--o)}
+  100%{transform:translate3d(var(--drift),var(--fall),0);opacity:0}
+}
+@media (prefers-reduced-motion:reduce){
+  .hero__snow{display:none}
+}
+
+.project-card__badges .badge--type{
+  background:var(--lime);
+  color:#10120d;
+  font-weight:600;
+}
+
 /* Advantages (moved features) */
 .hero-features-wrap{
   position:relative;

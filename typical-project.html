@@ -107,6 +107,7 @@
             <p class="project-description" id="typeDescription"></p>
 
             <div class="project-details">
+              <div><span>Тип дома</span><b id="typeStructure"></b></div>
               <div><span>Фундамент</span><b id="typeFoundation"></b></div>
               <div><span>Стены</span><b id="typeWalls"></b></div>
               <div><span>Кровля</span><b id="typeRoof"></b></div>
@@ -350,6 +351,7 @@
       setText('#typeBeds', project.beds);
       setText('#typeBaths', project.baths);
       setText('#typeDescription', project.description);
+      setText('#typeStructure', project.typeLabel || '—');
       setText('#typeFoundation', project.foundation);
       setText('#typeWalls', project.walls);
       setText('#typeRoof', project.roof);
